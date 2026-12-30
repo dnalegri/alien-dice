@@ -1,7 +1,72 @@
 # alien-dice
 
-Widgets for a private, fan-made solo horror game using the *Alien* RPG, Evolved Edition. Not official, and not for sale.
+Widgets for a private, fan-made solo horror game using the *Alien* RPG, Evolved Edition. Not official, and not for sale. No rulebook text is stored here.
 
-- `portraits/` holds the faces for the cast cards, with `cast.json` describing each one.
+Five files, one per job. Each draws itself into its own closed-off space, so several can share a page.
 
-Portraits by **od_bo**: https://od-bo.itch.io/alien-rpg-portrait-pack. See `portraits/CREDITS.md`.
+| File | Call |
+|---|---|
+| `roller.js` | `AlienDice(CHECK, STATE, mount)` |
+| `terminal.js` | `AlienTerminal(DATA, mount)` |
+| `tracker.js` | `AlienTracker(DATA, mount)` |
+| `map.js` | `AlienMap(DATA, mount)` |
+| `cards.js` | `AlienStatus(STATE, CHANGES, mount)` and `AlienCards(DATA, mount)` |
+
+```html
+<div id="alien"></div>
+<script src="https://cdn.jsdelivr.net/gh/dnalegri/alien-dice@COMMIT/roller.js"></script>
+<script>AlienDice({id:'story-014',title:'Stop the bleeding',a:['Empathy',4],s:['Medical Aid',2]},{stress:2,res:3,hp:3,max:4})</script>
+```
+
+`mount` can be left out: it uses `#alien`, then the page body. Always lock to a commit. `test.html#dice/skill` (or `#terminal`, `#tracker`, `#map`, `#status`, `#cards`) shows each one with the samples in `samples.js`, which are the best guide to the fields.
+
+**Every roll and every scan needs its own `id`, never used before.** The finished result is saved under it, so reopening the chat shows the same result. A repeated id shows the old roll. With no id nothing is saved.
+
+## Dice
+
+`STATE`: `stress`, `res` (Resolve), `hp`, `max`, `cond` (list of active stress responses), `panic`, `deaths` (death rolls passed), `Air`, `Ammo`, `Power`, `android` (true means no stress dice and no pushing).
+
+`CHECK`: `id`, `kind`, `title`, `scene`, plus:
+
+| `kind` | Also needs |
+|---|---|
+| `skill` | `a:['Wits',3]`, `s:['Comtech',2]`, `mods:[['Tool',1]]`, `say:{win,over,fail}` |
+| `vs` | the same, and `them:['Name',dice]` |
+| `attack` | the same as skill, and `hit` (weapon damage) |
+| `dodge` | the same as skill, `them`, and `hit` |
+| `panic` | nothing |
+| `supply` | `what`: `Air`, `Ammo` or `Power` |
+| `injury` | nothing |
+| `death` | `a:['Strength',n]`, `s:['Stamina',n]` |
+| `hazard` | `n` dice, and `head` if it isn't fire |
+| `order` | `who`: everyone else's names |
+
+`passive:true` means no pushing and no stress response. `pushes:2` is for a talent that allows a second push.
+
+## Terminal
+
+`name`, `note`, `clock`, `level` (0 fine, 1 damaged, 2 critical), `alert`, `left` (seconds on the countdown), `style` (`folders` or `columns`), `readings:[['Power',98]]` (up to three), `hello:{head,text}`, `boot` (lines), and up to six `pages`.
+
+A page: `k` (key), `n` (short name), `long`, `group`, `head`, and any of `text`, `rows`, `tape:{lines,knocks,after}`, `plan`. `again` is a list of texts for the second, third and later visits. `fails:1` gives no answer the first time, `fails:'always'` never answers (`why` says why). `refuse:true` plays the denial. A line starting with `!` is a warning. **Step away** tells the chat which pages were read.
+
+## Tracker
+
+`id`, `power`, `contacts:[{b,z,to}]`, `goal`, `name`, `tag`. `b` is degrees (0 ahead, minus left, 180 behind), `z` is zones away (1 to 4), `to` is where it drifts. Only send things that moved in the last stretch. One card is one scan. It rolls for power first.
+
+## Map
+
+`me:{deck,x,y,face}`, `goal:{deck,x,y,text,note}`, `scan:{deck,x,y,room,text}`, `room` (picked at the start), and `decks:[{id,name,rooms,doors,vents,terminals}]`. The canvas is about 1000 by 600.
+
+A room: `n`, `at:[x,y,w,h]` or `shape:[[x,y]]`, `hole`, `cut` (corner size), `s` (2 been there, 1 on the map, 0 not seen), `label:[x,y,anchor]`, `inside` (an SVG path), `note`, `lift`, `fresh` (just added). **Send unseen rooms with no name**, so the page can't spoil them. A door: `[x,y,'h' or 'v','l' locked or 'b' broken,label,[x,y]]`.
+
+## Status and cards
+
+`AlienStatus` takes the dice `STATE` plus `name`, `pic`, `where`. `CHANGES` is what just moved, as differences: `{stress:1,hp:-1,note:'You pushed.'}`.
+
+`AlienCards` takes any of `you`, `crew` (a list) and `ship`. `pic` is a name from `portraits/cast.json`, or `mine`. `logo` is Star, Company, Colony service, Dock union, Security, Medical, Science, Flight, Salvage, None or Your logo. A picture the player adds stays in her own browser and is never uploaded. Leave `you.pic` out until she has picked.
+
+## Credits
+
+- Portraits by **od_bo**: https://od-bo.itch.io/alien-rpg-portrait-pack. See `portraits/CREDITS.md`.
+- The 3D dice throw, the sound tools and the save and send code started in `dnalegri/dice-roller`.
+- Dice drawn with three.js. Lettering: Jost, Schibsted Grotesk, VT323, Panelcut (ours) and Deckbit (cut from DejaVu Sans Mono Bold, notice in `fonts/fonts.css`).
