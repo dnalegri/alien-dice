@@ -23,7 +23,7 @@ const CSS=`*{box-sizing:border-box}:host{display:block}
 button{font:500 17px Jost,sans-serif;min-height:44px;border:0;border-radius:2px;background:none;color:var(--ink);cursor:pointer;padding:0 8px}
 button:hover{text-decoration:underline;text-underline-offset:4px}button:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
 #push{position:relative;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}#push u{position:absolute;inset:0;background:var(--red);transform:scaleX(0);transform-origin:0 0}#push span{position:relative}
-#err{min-height:26px;color:var(--dim);font-size:16px;padding-top:3px}.opts{display:flex;justify-content:center;gap:4px 14px;flex-wrap:wrap}.opts button{color:var(--dim);font-weight:400;font-size:16px}
+#err{min-height:26px;color:var(--dim);font-size:16px;padding-top:16px}.opts{margin-top:10px;display:flex;justify-content:center;gap:4px 14px;flex-wrap:wrap}.opts button{color:var(--dim);font-weight:400;font-size:16px}
 .fx{position:absolute;pointer-events:none}
 #num.nil:before{background:#c4210f;opacity:.1;animation:drain 2.4s ease-out}#num.nil #cnt{font-size:104px;color:#d9ddd9}#ban .mech{color:var(--dim);font-size:17px}
 .al.hurt{animation:power 1.15s ease-out}.dw.out{filter:hue-rotate(-20deg) brightness(.24) saturate(.5)!important;transition:filter .06s}
