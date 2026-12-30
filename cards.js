@@ -1,4 +1,4 @@
-/* The status strip and the cast cards. AlienStatus(STATE, CHANGES, mount) and AlienCards(DATA, mount). See README.md.
+/* The status strip and the cast cards. AlienStatus(STATE, CHANGES, mount), AlienEntrance(PEOPLE, mount) and AlienCards(DATA, mount). See README.md.
    Portraits by od_bo: https://od-bo.itch.io/alien-rpg-portrait-pack */
 (function(){
 const CSS=`*{box-sizing:border-box}:host{display:block;--bg:#07090a;--pan:#1a1d21;--ink:#f3f7f5;--dim:#a2aeab;--ln:#2f8574;--l2:#1f5147;--tx:#3fae97;--gr:#429e5a;--teal:#23685f;--st:#f2df0d;--red:#ff5a45;--am:#ffb02e}
@@ -35,15 +35,14 @@ main{max-width:1120px;margin:0 auto;padding:18px 18px 40px}
 /* fonts belong to the page, everything else lives in the widget's own shadow root, so two widgets can share a page */
 const sheets=window.__alienFonts||(window.__alienFonts={});
 function fonts(l){return Promise.race([Promise.all(l.map(u=>sheets[u]||(sheets[u]=new Promise(ok=>{const k=document.createElement('link');k.rel='stylesheet';k.href=u;k.onload=k.onerror=ok;document.head.append(k);})))),new Promise(ok=>setTimeout(ok,2500))]);}
-function attach(mount,HTML){mount=mount||document.getElementById('alien')||document.body;const host=document.createElement('div');mount.append(host);const root=host.attachShadow({mode:'open'});root.innerHTML='<style>'+CSS+'</style>'+HTML;return root;}
+function attach(mount,HTML,css){mount=mount||document.getElementById('alien')||document.body;const host=document.createElement('div');mount.append(host);const root=host.attachShadow({mode:'open'});root.innerHTML='<style>'+(css||CSS)+'</style>'+HTML;return root;}
 const esc=v=>String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 /* a finished card is remembered under its own id where the page allows it, so reopening the chat can't change a result. No id, nothing remembered */
 const keep=k=>({get(){if(!k)return null;try{return JSON.parse(localStorage.getItem(k));}catch(e){return null;}},set(v){if(k)try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}});
 const send=m=>{if(typeof sendPrompt!=='function')return false;try{sendPrompt(m);return true;}catch(e){return false;}},NOSEND='Could not send. Tell the Game Mother yourself.';
 const BASE=(document.currentScript&&document.currentScript.src||'').replace(/[^/]*$/,'');
 const STAR='M50 6C53 36 64 47 94 50C64 53 53 64 50 94C47 64 36 53 6 50C36 47 47 36 50 6Z';
-let uid=0;
-const nobody=()=>{const id='p'+(++uid);return`<svg viewBox="0 0 320 232" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><filter id="${id}" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".02 .7" numOctaves="3" seed="9"/><feColorMatrix values="0 0 0 0 .55 0 0 0 0 .75 0 0 0 0 .7 1.6 0 0 0 -.55"/></filter><rect width="320" height="232" fill="#07100f"/><rect width="320" height="232" filter="url(#${id})" opacity=".75"/></svg>`;};
+const nobody=()=>`<svg viewBox="0 0 120 150" preserveAspectRatio="xMidYMid meet" style="background:#0b1413" role="img" aria-label="Unknown"><text x="60" y="99" text-anchor="middle" font-family="'Schibsted Grotesk',sans-serif" font-weight="800" font-size="70" fill="#3fae97">?</text></svg>`;
 /* our ship from the side: a long spine, four tanks, a blunt head and a drum of engines */
 const ship=()=>{let s='';const r=(n=>()=>(n=n*16807%2147483647)/2147483647)(11);for(let i=0;i<70;i++)s+=`<circle cx="${(r()*320).toFixed(1)}" cy="${(r()*322-45).toFixed(1)}" r="${(.3+r()*.8).toFixed(2)}" opacity="${(.25+r()*.6).toFixed(2)}"/>`;const tank=x=>`<path d="M${x} 104h34l5 6v32l-5 6h-34l-5-6v-32Z" fill="#4b5552"/><path d="M${x} 104h34l5 6h-44Z" fill="#a9b5af"/><path d="M${x+11} 104v44M${x+23} 104v44" stroke="#2b3331" stroke-width="2"/>`;
 return`<svg viewBox="0 -45 320 322" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect y="-45" width="320" height="322" fill="#050807"/><g fill="#dfeee8">${s}</g><path d="M120 290A240 240 0 0 1 330 176V290Z" fill="#0e2926"/><path d="M120 290A240 240 0 0 1 330 176" fill="none" stroke="#4aa493" stroke-width="1.5"/>
@@ -77,6 +76,21 @@ const plate=(l,v)=>`<div class="plate"><svg preserveAspectRatio="none" viewBox="
 const big=v=>`<div class="big"><svg viewBox="0 0 62 62" aria-hidden="true"><path d="M11 2H51L60 11V51L51 60H11L2 51V11Z" fill="#0e1316"/><path d="M34 2H51L60 11V24M60 34V51L51 60H40M28 60H11L2 51V38M2 28V11L11 2H22" fill="none" stroke="#2f8574" stroke-width="2"/><path d="M51 2L60 11M11 60L2 51" stroke="#5cd0b6" stroke-width="2"/></svg><span>${v}</span></div>`;
 const say=(h,t)=>`<div class="say">${k(h)}<p>${esc(t)}</p></div>`,sec=(t,b,open=true)=>`<button class="sec" aria-expanded="${open}">${t}<svg viewBox="0 0 14 9"><path d="M1 8L7 2L13 8" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button><div class="bd">${b}</div>`;
 const deco=host=>{const R=host.style,u=x=>`url("data:image/svg+xml,${encodeURIComponent(x)}")`,N='xmlns="http://www.w3.org/2000/svg"';R.setProperty('--grain',u(`<svg ${N} width="180" height="180"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2"/><feColorMatrix values="0 0 0 0 .6 0 0 0 0 .7 0 0 0 0 .68 0 0 0 .55 -.16"/></filter><rect width="180" height="180" filter="url(#n)"/></svg>`));R.setProperty('--plating',u(`<svg ${N} width="330" height="420" fill="none" stroke="#2a3135" stroke-width="1.3"><path d="M-10 70H90L130 110V230L70 290H-10M340 40H250L210 80V170L260 220H340M130 170H210M70 290V430M260 220V330L190 400V430M260 330H340"/></svg>`));R.setProperty('--weave',u(`<svg ${N} width="6" height="6" stroke="#3fae97" stroke-opacity=".10"><path d="M-1 7L7 -1M-1 1L1 -1M5 7L7 5"/></svg>`));};
+/* someone walks in. The slide, the stagger and the one line about how they look come from dice-roller, scenes.js, VTMEntrance */
+window.AlienEntrance=function(PEOPLE,mount){
+fonts(['https://cdn.jsdelivr.net/npm/@fontsource/schibsted-grotesk@5/700.css', 'https://cdn.jsdelivr.net/npm/@fontsource/schibsted-grotesk@5/800.css', 'https://cdn.jsdelivr.net/npm/@fontsource/jost@5/400.css', 'https://cdn.jsdelivr.net/npm/@fontsource/jost@5/500.css']);
+const L=[].concat(PEOPLE||[]).slice(0,6),root=attach(mount,`<section class="en${L.length===1?' one':''}" aria-label="Arriving"></section>`,`:host{display:block}*{box-sizing:border-box}
+.en{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:26px 24px;padding:12px 8px}.en.one{grid-template-columns:minmax(0,420px)}
+.p{position:relative;isolation:isolate;display:grid;grid-template-columns:118px 1fr;min-height:158px;background:#1a1d21;border-radius:10px;box-shadow:0 0 0 1px #343a40,0 0 0 5px #101315,0 0 0 6px #262c30;color:#f3f7f5;font:400 16px/1.35 Jost,system-ui,sans-serif;animation:e .7s cubic-bezier(.2,.7,.2,1) both}@keyframes e{from{opacity:0;transform:translateX(-26px)}}
+.p:before,.p:after{content:'';position:absolute;inset:0;border-radius:10px;pointer-events:none}.p:before{z-index:-1;opacity:.5;background:var(--plating)}.p:after{opacity:.2;mix-blend-mode:overlay;background:var(--grain)}
+.f{position:relative;overflow:hidden;border-radius:10px 0 0 10px;background:#0b1413}.f>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.c{position:absolute;left:106px;top:0;height:100%;width:52px;z-index:1;color:#4cc4ab}
+.t{position:relative;overflow:hidden;padding:16px 12px 16px 46px;display:grid;align-content:center;text-align:center}.t>*{position:relative}.t .h{position:absolute;width:150px;height:150px;right:-14px;top:-30px;color:#5cd0b6;opacity:.055}
+.n{font:800 21px/1.1 'Schibsted Grotesk',sans-serif;letter-spacing:-.028em}.j{color:#3fae97;margin-top:4px}.r{height:1.5px;background:#1f5147;margin:11px 0 10px}.l{color:#ccd5d2}
+@media(prefers-reduced-motion:reduce){.p{animation:none}}`),box=root.querySelector('.en');deco(root.host);
+const side=l=>`<svg class="c" viewBox="0 0 52 158" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M12 -60V218H19L22 212V130L46 118V40L22 28V-54L19 -60Z" fill="#101618"/><path d="M12 -60V218M22 -60V28L46 40V118L22 130V218M22 28H12M22 130H12" fill="none" stroke="#2f8574" stroke-width="1.8"/>${mark(l,15,65,27)}</svg>`;
+box.innerHTML=L.map((p,i)=>{const l=p.logo?logo(p.logo):9;return`<article class="p" style="animation-delay:${(.1+i*.6).toFixed(1)}s"><div class="f">${face(p)}</div>${side(l)}<div class="t"><svg class="h" viewBox="0 0 100 100" aria-hidden="true">${mark(l,0,0,100)}</svg><div class="n">${esc(p.name||'Someone')}</div>${p.job?`<div class="j">${esc(p.job)}</div>`:''}${p.look?`<div class="r"></div><div class="l">${esc(p.look)}</div>`:''}</div></article>`;}).join('');
+};
 window.AlienStatus=function(STATE,CHANGES,mount){
 fonts(['https://cdn.jsdelivr.net/npm/@fontsource/schibsted-grotesk@5/700.css', 'https://cdn.jsdelivr.net/npm/@fontsource/schibsted-grotesk@5/800.css', 'https://cdn.jsdelivr.net/npm/@fontsource/jost@5/400.css', 'https://cdn.jsdelivr.net/npm/@fontsource/jost@5/500.css']);
 const root=attach(mount,'<main style="padding:4px"><section id="strip" class="pan" aria-label="Status"></section></main>'),host=root.host,$=i=>root.getElementById(i);

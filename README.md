@@ -10,7 +10,7 @@ Five files, one per job. Each draws itself into its own closed-off space, so sev
 | `terminal.js` | `AlienTerminal(DATA, mount)` |
 | `tracker.js` | `AlienTracker(DATA, mount)` |
 | `map.js` | `AlienMap(DATA, mount)` |
-| `cards.js` | `AlienStatus(STATE, CHANGES, mount)` and `AlienCards(DATA, mount)` |
+| `cards.js` | `AlienStatus(STATE, CHANGES, mount)`, `AlienEntrance(PEOPLE, mount)` and `AlienCards(DATA, mount)` |
 
 ```html
 <div id="alien"></div>
@@ -18,7 +18,7 @@ Five files, one per job. Each draws itself into its own closed-off space, so sev
 <script>AlienDice({id:'story-014',title:'Stop the bleeding',a:['Empathy',4],s:['Medical Aid',2]},{stress:2,res:3,hp:3,max:4})</script>
 ```
 
-`mount` can be left out: it uses `#alien`, then the page body. Always lock to a commit. `test.html#dice/skill` (or `#terminal`, `#tracker`, `#map`, `#status`, `#cards`) shows each one with the samples in `samples.js`, which are the best guide to the fields.
+`mount` can be left out: it uses `#alien`, then the page body. Always lock to a commit. `test.html#dice/skill` (or `#terminal`, `#tracker`, `#map`, `#status`, `#entrance`, `#cards`) shows each one with the samples in `samples.js`, which are the best guide to the fields.
 
 **Every roll and every scan needs its own `id`, never used before.** The finished result is saved under it, so reopening the chat shows the same result. A repeated id shows the old roll. With no id nothing is saved.
 
@@ -63,7 +63,16 @@ A room: `n`, `at:[x,y,w,h]` or `shape:[[x,y]]`, `hole`, `cut` (corner size), `s`
 
 `AlienStatus` takes the dice `STATE` plus `name`, `pic`, `where`. `CHANGES` is what just moved, as differences: `{stress:1,hp:-1,note:'You pushed.'}`.
 
+`AlienEntrance` is the small card for someone walking in. It takes a list of people, each with `name`, `job`, `pic`, `logo` and `look` (one line, only what can be seen). Leave out whatever the player hasn't learned: no `pic` shows a question mark, no `name` shows "Someone".
+
 `AlienCards` takes any of `you`, `crew` (a list) and `ship`. `pic` is a name from `portraits/cast.json`, or `mine`. `logo` is Star, Company, Colony service, Dock union, Security, Medical, Science, Flight, Salvage, None or Your logo. A picture the player adds stays in her own browser and is never uploaded. Leave `you.pic` out until she has picked.
+
+## When each one appears
+
+- **Dice:** alone, at the end of a reply, when a roll is needed. Never stacked with the status card.
+- **Status card:** at the end of the reply after the roll, once the story has said what happened, and only if something changed.
+- **Entrance card:** at the top of a reply, when someone first appears, when a new scene opens (up to three of the people there), or when someone returns changed. Not for every coming and going, and never for the creature.
+- **Cast cards:** in session zero, when the player gets to know someone, or when she asks with `[cast]`. `[status]` does the same for the status card.
 
 ## Credits
 
