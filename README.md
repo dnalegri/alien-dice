@@ -47,7 +47,7 @@ Five files, one per job. Each draws itself into its own closed-off space, so sev
 
 `name`, `note`, `clock`, `level` (0 fine, 1 damaged, 2 critical), `alert`, `left` (seconds on the countdown), `style` (`folders` or `columns`), `readings:[['Power',98]]` (up to three), `hello:{head,text}`, `boot` (lines), and up to six `pages`.
 
-A page: `k` (key), `n` (short name), `long`, `group`, `head`, and any of `text`, `rows`, `tape:{lines,knocks,after}`, `plan`. `again` is a list of texts for the second, third and later visits. `fails:1` gives no answer the first time, `fails:'always'` never answers (`why` says why). `files:[{name,job,pic,text}]` (up to nine) makes a page of crew files: a numbered list, and each file opens with an ID photo printed in dots. `pic` is a path in this repo without the ending, such as `crew/054`, chosen from `crew/crew.json`. `gone:true` shows the negative: use it when the ship lists someone as dead or missing, and never explain it. Never use a face that gives away an android nobody knows about. Leave `pic` out for "No photo". `refuse:true` plays the denial. A line starting with `!` is a warning. **Step away** tells the chat which pages were read.
+A page: `k` (key), `n` (short name), `long`, `group`, `head`, and any of `text`, `rows`, `tape:{lines,knocks,after}`, `plan`. `again` is a list of texts for the second, third and later visits. `fails:1` gives no answer the first time, `fails:'always'` never answers (`why` says why). `files:[{name,job,pic,text}]` (up to nine) makes a page of crew files: a numbered list, and each file opens with an ID photo printed in dots. `pic` is a path in this repo without the ending, from `portraits/` (realistic) or `crew/` (drawn, listed in `crew/crew.json`). Someone with a cast card keeps the same face here. `gone:true` shows the negative: use it when the ship lists someone as dead or missing, and never explain it. Never use a face that gives away an android nobody knows about. Leave `pic` out for "No photo". `refuse:true` plays the denial. A line starting with `!` is a warning. **Step away** tells the chat which pages were read.
 
 ## Tracker
 
@@ -61,11 +61,11 @@ A room: `n`, `at:[x,y,w,h]` or `shape:[[x,y]]`, `hole`, `cut` (corner size), `s`
 
 ## Status and cards
 
-`AlienStatus` takes the dice `STATE` plus `name`, `pic`, `where`. `CHANGES` is what just moved, as differences: `{stress:1,hp:-1,note:'You pushed.'}`.
+`AlienStatus` takes the dice `STATE` plus `name`, `pic`, `where`. `CHANGES` is what just moved, as differences: `{stress:1,hp:-1,cond:'Shakes',note:'You pushed.'}`. Each stress response in `cond` and a lasting `panic` gets its own red tile with what it does. `hurts:[['Broken arm','what it does']]` adds injuries, with the effect taken from the rulebook.
 
 `AlienEntrance` is the small card for someone walking in. It takes a list of people, each with `name`, `job`, `pic`, `logo` and `look` (one line, only what can be seen). Leave out whatever the player hasn't learned: no `pic` shows a question mark, no `name` shows "Someone".
 
-`AlienCards` takes any of `you`, `crew` (a list) and `ship`. `pic` is a name from `portraits/cast.json`, or `mine`. `logo` is Star, Company, Colony service, Dock union, Security, Medical, Science, Flight, Salvage, None or Your logo. A picture the player adds stays in her own browser and is never uploaded. Leave `you.pic` out until she has picked.
+`AlienCards` takes any of `you`, `crew` (a list) and `ship`. `pic` is a name from `portraits/cast.json`, or `mine`. `logo` is Star, Weyland-Yutani, Lasalle Bionational, Hyperdyne Systems, Jĭngtì Lóng, Chigusa, Alphatech, Lockmart, Gemba Systec, Interstellar Commerce, Seegson, Kelland Mining, Nexum, Terminus Security, None or Your logo. A picture the player adds stays in her own browser and is never uploaded. Leave `you.pic` out until she has picked.
 
 ## When each one appears
 
@@ -78,6 +78,7 @@ A room: `n`, `at:[x,y,w,h]` or `shape:[[x,y]]`, `hole`, `cut` (corner size), `s`
 
 - Portraits by **od_bo**: https://od-bo.itch.io/alien-rpg-portrait-pack. See `portraits/CREDITS.md`.
 - Crew file photos by **Víctor J. Merino**, CC BY-NC 4.0, not for commercial use: https://ashen-victor.itch.io/sci-fi-character-portraits-poject. See `crew/CREDITS.md`.
+- Company logos: ours, except four marks by **World Zero**, CC BY 4.0: https://worldzero.itch.io/corporate-portfolio. See `logos/CREDITS.md`.
 - Ship signs by **Lazarus** (Varga László), MIT: https://gm-lazarus.itch.io/open-spacecraft-icons. See `icons/LICENSE`.
 - The 3D dice throw, the sound tools and the save and send code started in `dnalegri/dice-roller`.
 - Dice drawn with three.js. Lettering: Jost, Schibsted Grotesk, VT323, Panelcut (ours) and Deckbit (cut from DejaVu Sans Mono Bold, notice in `fonts/fonts.css`).
