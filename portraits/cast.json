@@ -1,0 +1,926 @@
+[
+ {
+  "id": "colonial_marine_01_f",
+  "job": "colonial_marine",
+  "g": "f",
+  "age": "20s",
+  "look": "Blonde hair tied up and coming loose, light skin. Wary, looking over her shoulder"
+ },
+ {
+  "id": "colonial_marine_01_m",
+  "job": "colonial_marine",
+  "g": "m",
+  "age": "40s",
+  "look": "Bald, heavy brow, light skin. A hard stare from under it"
+ },
+ {
+  "id": "colonial_marine_02_f",
+  "job": "colonial_marine",
+  "g": "f",
+  "age": "20s",
+  "look": "Short dark hair, light skin, dirt on her cheek. Guarded"
+ },
+ {
+  "id": "colonial_marine_02_m",
+  "job": "colonial_marine",
+  "g": "m",
+  "age": "30s",
+  "look": "Dark buzz cut, stubble, square jaw. Looks like he's already decided"
+ },
+ {
+  "id": "colonial_marine_03_f",
+  "job": "colonial_marine",
+  "g": "f",
+  "age": "20s",
+  "look": "Black hair swept over one eye, light skin. Quiet and watchful"
+ },
+ {
+  "id": "colonial_marine_03_m",
+  "job": "colonial_marine",
+  "g": "m",
+  "age": "30s",
+  "look": "Short black hair, sharp cheekbones, light tan skin. Steady"
+ },
+ {
+  "id": "colonial_marine_04_f",
+  "job": "colonial_marine",
+  "g": "f",
+  "age": "30s",
+  "look": "Short spiky dark hair, light skin, a cold direct look"
+ },
+ {
+  "id": "colonial_marine_04_m",
+  "job": "colonial_marine",
+  "g": "m",
+  "age": "30s",
+  "look": "Shaved sides, full beard, scowling into the light"
+ },
+ {
+  "id": "colonial_marine_05_f",
+  "job": "colonial_marine",
+  "g": "f",
+  "age": "30s",
+  "look": "Cropped black hair, very dark skin, half in shadow. Unreadable"
+ },
+ {
+  "id": "colonial_marine_05_m",
+  "job": "colonial_marine",
+  "g": "m",
+  "age": "20s",
+  "look": "Tight fade, dark skin, short beard. Alert, chin down"
+ },
+ {
+  "id": "colonial_marine_06_f",
+  "job": "colonial_marine",
+  "g": "f",
+  "age": "20s",
+  "look": "Short dark hair, light skin, big tired eyes"
+ },
+ {
+  "id": "colonial_marine_06_m",
+  "job": "colonial_marine",
+  "g": "m",
+  "age": "30s",
+  "look": "Dark hair and thick beard, half his face in shadow"
+ },
+ {
+  "id": "colonial_marshal_01_f",
+  "job": "colonial_marshal",
+  "g": "f",
+  "age": "50s",
+  "look": "Dark shoulder-length hair, lined face, leather jacket. Seen it before"
+ },
+ {
+  "id": "colonial_marshal_01_m",
+  "job": "colonial_marshal",
+  "g": "m",
+  "age": "60s",
+  "look": "Thinning gray hair, goatee, bags under his eyes. Not impressed"
+ },
+ {
+  "id": "colonial_marshal_02_f",
+  "job": "colonial_marshal",
+  "g": "f",
+  "age": "20s",
+  "look": "Choppy dark hair, leather jacket. Looks new to the job"
+ },
+ {
+  "id": "colonial_marshal_02_m",
+  "job": "colonial_marshal",
+  "g": "m",
+  "age": "50s",
+  "look": "Messy dark hair, gray stubble, worn green jacket. Hasn't slept"
+ },
+ {
+  "id": "colonial_marshal_03_f",
+  "job": "colonial_marshal",
+  "g": "f",
+  "age": "30s",
+  "look": "Dark hair pinned back, light skin, chin up. Hard to fool"
+ },
+ {
+  "id": "colonial_marshal_03_m",
+  "job": "colonial_marshal",
+  "g": "m",
+  "age": "50s",
+  "look": "Short graying hair, mustache and goatee. Patient and heavy-eyed"
+ },
+ {
+  "id": "colonial_marshal_04_f",
+  "job": "colonial_marshal",
+  "g": "f",
+  "age": "30s",
+  "look": "Big dark curls, brown skin, eyes down. Thinking something over"
+ },
+ {
+  "id": "colonial_marshal_04_m",
+  "job": "colonial_marshal",
+  "g": "m",
+  "age": "60s",
+  "look": "Silver hair and beard, deep lines, long coat. An old hand"
+ },
+ {
+  "id": "colonial_marshal_05_f",
+  "job": "colonial_marshal",
+  "g": "f",
+  "age": "30s",
+  "look": "Short locs, dark skin, looking up. Curious and open"
+ },
+ {
+  "id": "colonial_marshal_05_m",
+  "job": "colonial_marshal",
+  "g": "m",
+  "age": "50s",
+  "look": "Short hair, graying beard, brown skin. Kind, worried eyes"
+ },
+ {
+  "id": "colonial_marshal_06_f",
+  "job": "colonial_marshal",
+  "g": "f",
+  "age": "40s",
+  "look": "Long black hair, pale, one eye lost in shadow. Suspicious"
+ },
+ {
+  "id": "colonial_marshal_06_m",
+  "job": "colonial_marshal",
+  "g": "m",
+  "age": "50s",
+  "look": "Dark hair, gray goatee, deep-set eyes. Listening more than talking"
+ },
+ {
+  "id": "company_agent_01_f",
+  "job": "company_agent",
+  "g": "f",
+  "age": "20s",
+  "look": "Short dark bob, light skin, earring. Pleasant and hard to read"
+ },
+ {
+  "id": "company_agent_01_m",
+  "job": "company_agent",
+  "g": "m",
+  "age": "40s",
+  "look": "Swept dark hair, sharp cheekbones, tie. Frowning at you"
+ },
+ {
+  "id": "company_agent_02_f",
+  "job": "company_agent",
+  "g": "f",
+  "age": "30s",
+  "look": "Dark hair slicked to one side, light skin. Cool and sure of herself"
+ },
+ {
+  "id": "company_agent_02_m",
+  "job": "company_agent",
+  "g": "m",
+  "age": "30s",
+  "look": "Slicked hair, thin mustache, face mostly in shadow"
+ },
+ {
+  "id": "company_agent_03_f",
+  "job": "company_agent",
+  "g": "f",
+  "age": "20s",
+  "look": "Chin-length black hair, light skin. Soft, distant expression"
+ },
+ {
+  "id": "company_agent_03_m",
+  "job": "company_agent",
+  "g": "m",
+  "age": "40s",
+  "look": "Neat black hair, tie, looking slightly down at you"
+ },
+ {
+  "id": "company_agent_04_f",
+  "job": "company_agent",
+  "g": "f",
+  "age": "20s",
+  "look": "Very short dark hair, light brown skin. Attentive"
+ },
+ {
+  "id": "company_agent_04_m",
+  "job": "company_agent",
+  "g": "m",
+  "age": "40s",
+  "look": "Neat dark hair, mustache, a worried crease between his brows"
+ },
+ {
+  "id": "company_agent_05_f",
+  "job": "company_agent",
+  "g": "f",
+  "age": "30s",
+  "look": "Dark hair pulled tight, hoop earrings, brown skin. A look that says no"
+ },
+ {
+  "id": "company_agent_05_m",
+  "job": "company_agent",
+  "g": "m",
+  "age": "40s",
+  "look": "Close-cropped hair, dark skin, trimmed goatee. Calm"
+ },
+ {
+  "id": "company_agent_06_f",
+  "job": "company_agent",
+  "g": "f",
+  "age": "30s",
+  "look": "Dark hair pulled back, pale, suit and tie. Severe"
+ },
+ {
+  "id": "company_agent_06_m",
+  "job": "company_agent",
+  "g": "m",
+  "age": "30s",
+  "look": "Swept dark hair, light beard. Friendly, maybe too friendly"
+ },
+ {
+  "id": "entertainer_01_f",
+  "job": "entertainer",
+  "g": "f",
+  "age": "20s",
+  "look": "Pale blonde bob with bangs, choker, green blazer. Bored"
+ },
+ {
+  "id": "entertainer_01_m",
+  "job": "entertainer",
+  "g": "m",
+  "age": "20s",
+  "look": "Tousled dark hair, face in deep shadow, open collar"
+ },
+ {
+  "id": "entertainer_02_f",
+  "job": "entertainer",
+  "g": "f",
+  "age": "20s",
+  "look": "Black bob, choker, hoop earring. Posing, and knows it"
+ },
+ {
+  "id": "entertainer_02_m",
+  "job": "entertainer",
+  "g": "m",
+  "age": "30s",
+  "look": "Tall swept hair, goatee, open jacket. Charming"
+ },
+ {
+  "id": "entertainer_03_f",
+  "job": "entertainer",
+  "g": "f",
+  "age": "20s",
+  "look": "Choppy short hair, looking down from under her bangs"
+ },
+ {
+  "id": "entertainer_03_m",
+  "job": "entertainer",
+  "g": "m",
+  "age": "20s",
+  "look": "Bleached swept hair, chin up. Performing for someone"
+ },
+ {
+  "id": "entertainer_04_f",
+  "job": "entertainer",
+  "g": "f",
+  "age": "30s",
+  "look": "Short bleached hair swept over, big hoops, brown skin. Sad eyes"
+ },
+ {
+  "id": "entertainer_04_m",
+  "job": "entertainer",
+  "g": "m",
+  "age": "30s",
+  "look": "Dark hair, full beard, leather jacket. Easygoing"
+ },
+ {
+  "id": "entertainer_05_f",
+  "job": "entertainer",
+  "g": "f",
+  "age": "20s",
+  "look": "Close-cropped hair, hoop earring, very dark skin. Elegant, looking away"
+ },
+ {
+  "id": "entertainer_05_m",
+  "job": "entertainer",
+  "g": "m",
+  "age": "30s",
+  "look": "Short hair, very dark skin, chin lifted, almost all shadow"
+ },
+ {
+  "id": "entertainer_06_f",
+  "job": "entertainer",
+  "g": "f",
+  "age": "20s",
+  "look": "Dark hair swept back, choker, in profile. Proud"
+ },
+ {
+  "id": "entertainer_06_m",
+  "job": "entertainer",
+  "g": "m",
+  "age": "30s",
+  "look": "Short dark hair, beard, half a smile. Easy to like"
+ },
+ {
+  "id": "kid_01_f",
+  "job": "kid",
+  "g": "f",
+  "age": "child",
+  "look": "Dark hair in a messy tail, hoodie, face in shadow. Hiding something"
+ },
+ {
+  "id": "kid_01_m",
+  "job": "kid",
+  "g": "m",
+  "age": "teen",
+  "look": "Shaggy dark hair, jacket, half his face lit"
+ },
+ {
+  "id": "kid_02_f",
+  "job": "kid",
+  "g": "f",
+  "age": "child",
+  "look": "Short messy dark hair, freckled, worried"
+ },
+ {
+  "id": "kid_02_m",
+  "job": "kid",
+  "g": "m",
+  "age": "teen",
+  "look": "Tousled dark hair, hooded jacket. Serious"
+ },
+ {
+  "id": "kid_03_f",
+  "job": "kid",
+  "g": "f",
+  "age": "child",
+  "look": "Dark hair with bangs, wide eyes, about to cry"
+ },
+ {
+  "id": "kid_03_m",
+  "job": "kid",
+  "g": "m",
+  "age": "teen",
+  "look": "Shaggy black hair, hoodie, a scrape under one eye"
+ },
+ {
+  "id": "kid_04_f",
+  "job": "kid",
+  "g": "f",
+  "age": "teen",
+  "look": "Dark hair falling loose, brown skin, hood down. Wary"
+ },
+ {
+  "id": "kid_04_m",
+  "job": "kid",
+  "g": "m",
+  "age": "teen",
+  "look": "Windblown fair hair, dirt on his face, half in shadow"
+ },
+ {
+  "id": "kid_05_f",
+  "job": "kid",
+  "g": "f",
+  "age": "teen",
+  "look": "Short locs tied up, dark skin. Brave face"
+ },
+ {
+  "id": "kid_05_m",
+  "job": "kid",
+  "g": "m",
+  "age": "child",
+  "look": "Short curls, dark skin, hooded jacket. Watching everything"
+ },
+ {
+  "id": "kid_06_f",
+  "job": "kid",
+  "g": "f",
+  "age": "teen",
+  "look": "Messy hair in her eyes, smudged face. Stubborn"
+ },
+ {
+  "id": "kid_06_m",
+  "job": "kid",
+  "g": "m",
+  "age": "teen",
+  "look": "Swept dark hair, light skin. Trying to look older"
+ },
+ {
+  "id": "medic_01_f",
+  "job": "medic",
+  "g": "f",
+  "age": "30s",
+  "look": "Dark hair tied back, light skin, work shirt. Worn out and still kind"
+ },
+ {
+  "id": "medic_01_m",
+  "job": "medic",
+  "g": "m",
+  "age": "50s",
+  "look": "Silver swept hair, goatee, heavy eyes. Bad news on his face"
+ },
+ {
+  "id": "medic_02_f",
+  "job": "medic",
+  "g": "f",
+  "age": "20s",
+  "look": "Dark ponytail, pack straps, light brown skin. Determined"
+ },
+ {
+  "id": "medic_02_m",
+  "job": "medic",
+  "g": "m",
+  "age": "30s",
+  "look": "Short dark hair, stubble, frowning with worry"
+ },
+ {
+  "id": "medic_03_f",
+  "job": "medic",
+  "g": "f",
+  "age": "20s",
+  "look": "Dark hair with bangs, light skin, pale collar. Gentle"
+ },
+ {
+  "id": "medic_03_m",
+  "job": "medic",
+  "g": "m",
+  "age": "40s",
+  "look": "Black hair, wire glasses, looking down. Careful"
+ },
+ {
+  "id": "medic_04_f",
+  "job": "medic",
+  "g": "f",
+  "age": "30s",
+  "look": "Dark hair tied back, bruised-looking eyes. Something just happened"
+ },
+ {
+  "id": "medic_04_m",
+  "job": "medic",
+  "g": "m",
+  "age": "40s",
+  "look": "Dark hair, big full beard, eyes in shadow"
+ },
+ {
+  "id": "medic_05_f",
+  "job": "medic",
+  "g": "f",
+  "age": "20s",
+  "look": "Dark hair tied back, dark skin, tan jacket. Warm and level"
+ },
+ {
+  "id": "medic_05_m",
+  "job": "medic",
+  "g": "m",
+  "age": "30s",
+  "look": "Short fade, dark skin, pack straps. Focused"
+ },
+ {
+  "id": "medic_06_f",
+  "job": "medic",
+  "g": "f",
+  "age": "30s",
+  "look": "Messy dark hair, brow knotted. Upset and holding it in"
+ },
+ {
+  "id": "medic_06_m",
+  "job": "medic",
+  "g": "m",
+  "age": "30s",
+  "look": "Dark hair, beard, high collar. Looks at you straight"
+ },
+ {
+  "id": "officer_01_f",
+  "job": "officer",
+  "g": "f",
+  "age": "30s",
+  "look": "Wavy blonde hair to her jaw, open collar. Sure of herself"
+ },
+ {
+  "id": "officer_01_m",
+  "job": "officer",
+  "g": "m",
+  "age": "30s",
+  "look": "Swept dark hair, thin mustache, squinting into the light"
+ },
+ {
+  "id": "officer_02_f",
+  "job": "officer",
+  "g": "f",
+  "age": "40s",
+  "look": "Dark hair tied back, blue shirt. Calm and direct"
+ },
+ {
+  "id": "officer_02_m",
+  "job": "officer",
+  "g": "m",
+  "age": "40s",
+  "look": "Dark hair, mustache, gear straps. Looking past you"
+ },
+ {
+  "id": "officer_03_f",
+  "job": "officer",
+  "g": "f",
+  "age": "50s",
+  "look": "Short black hair, round wire glasses. Exact"
+ },
+ {
+  "id": "officer_03_m",
+  "job": "officer",
+  "g": "m",
+  "age": "30s",
+  "look": "Short black hair, faint mustache, crisp collar. By the book"
+ },
+ {
+  "id": "officer_04_f",
+  "job": "officer",
+  "g": "f",
+  "age": "30s",
+  "look": "Dark curls, light brown skin, open collar. Approachable"
+ },
+ {
+  "id": "officer_04_m",
+  "job": "officer",
+  "g": "m",
+  "age": "60s",
+  "look": "Gray swept hair, white beard, earring. Amused by something"
+ },
+ {
+  "id": "officer_05_f",
+  "job": "officer",
+  "g": "f",
+  "age": "30s",
+  "look": "Locs tied back, dark skin, high collar. Half in shadow"
+ },
+ {
+  "id": "officer_05_m",
+  "job": "officer",
+  "g": "m",
+  "age": "40s",
+  "look": "Short curly hair, very dark skin, earring. Serious"
+ },
+ {
+  "id": "officer_06_f",
+  "job": "officer",
+  "g": "f",
+  "age": "30s",
+  "look": "Auburn hair tied back, strong brows, flight jacket. Steady"
+ },
+ {
+  "id": "officer_06_m",
+  "job": "officer",
+  "g": "m",
+  "age": "50s",
+  "look": "Swept hair, short beard, lined face. Tired"
+ },
+ {
+  "id": "pilot_01_f",
+  "job": "pilot",
+  "g": "f",
+  "age": "30s",
+  "look": "Fair hair under a helmet, headset. Cold focus"
+ },
+ {
+  "id": "pilot_01_m",
+  "job": "pilot",
+  "g": "m",
+  "age": "50s",
+  "look": "Helmet and mic, full graying beard. Has landed worse"
+ },
+ {
+  "id": "pilot_02_f",
+  "job": "pilot",
+  "g": "f",
+  "age": "20s",
+  "look": "Helmet, strong brows, looking up at something"
+ },
+ {
+  "id": "pilot_02_m",
+  "job": "pilot",
+  "g": "m",
+  "age": "30s",
+  "look": "Helmet, thin mustache, a small confident smile"
+ },
+ {
+  "id": "pilot_03_f",
+  "job": "pilot",
+  "g": "f",
+  "age": "20s",
+  "look": "Dark helmet, light skin. Quiet concentration"
+ },
+ {
+  "id": "pilot_03_m",
+  "job": "pilot",
+  "g": "m",
+  "age": "20s",
+  "look": "Helmet with visor, face shaded, scarf. Shy"
+ },
+ {
+  "id": "pilot_04_f",
+  "job": "pilot",
+  "g": "f",
+  "age": "30s",
+  "look": "Helmet, full brows, brown skin, looking up. Hopeful"
+ },
+ {
+  "id": "pilot_04_m",
+  "job": "pilot",
+  "g": "m",
+  "age": "40s",
+  "look": "Goggles pushed up, long thin face, scarf. Dry"
+ },
+ {
+  "id": "pilot_05_f",
+  "job": "pilot",
+  "g": "f",
+  "age": "20s",
+  "look": "Helmet, dark skin, big eyes. Young and very good"
+ },
+ {
+  "id": "pilot_05_m",
+  "job": "pilot",
+  "g": "m",
+  "age": "30s",
+  "look": "Striped helmet, dark skin, beard. Glancing sideways"
+ },
+ {
+  "id": "pilot_06_f",
+  "job": "pilot",
+  "g": "f",
+  "age": "30s",
+  "look": "Big headphones over a helmet, chin up. Independent"
+ },
+ {
+  "id": "pilot_06_m",
+  "job": "pilot",
+  "g": "m",
+  "age": "40s",
+  "look": "Helmet, thick beard, one eye in shadow. Looks rough"
+ },
+ {
+  "id": "roughneck_01_f",
+  "job": "roughneck",
+  "g": "f",
+  "age": "40s",
+  "look": "Blonde hair under a work cap, overalls. Weary"
+ },
+ {
+  "id": "roughneck_01_m",
+  "job": "roughneck",
+  "g": "m",
+  "age": "50s",
+  "look": "Cap, gray stubble, weathered. Doesn't like the sound of that"
+ },
+ {
+  "id": "roughneck_02_f",
+  "job": "roughneck",
+  "g": "f",
+  "age": "30s",
+  "look": "Cap, loose dark hair, light eyes. Sharp"
+ },
+ {
+  "id": "roughneck_02_m",
+  "job": "roughneck",
+  "g": "m",
+  "age": "40s",
+  "look": "Cap pushed back, clean-shaven, plain shirt. Decent"
+ },
+ {
+  "id": "roughneck_03_f",
+  "job": "roughneck",
+  "g": "f",
+  "age": "30s",
+  "look": "Cap, dark hair tucked under it, light skin. Reserved"
+ },
+ {
+  "id": "roughneck_03_m",
+  "job": "roughneck",
+  "g": "m",
+  "age": "50s",
+  "look": "Cap, thin face, deep lines. Worried"
+ },
+ {
+  "id": "roughneck_04_f",
+  "job": "roughneck",
+  "g": "f",
+  "age": "30s",
+  "look": "Cap with goggles on it, face shaded. Tough"
+ },
+ {
+  "id": "roughneck_04_m",
+  "job": "roughneck",
+  "g": "m",
+  "age": "60s",
+  "look": "Dark cap, white beard, brown skin. Sad, patient eyes"
+ },
+ {
+  "id": "roughneck_05_f",
+  "job": "roughneck",
+  "g": "f",
+  "age": "50s",
+  "look": "Cap, dark skin, lined face, raised brows. Expects the worst"
+ },
+ {
+  "id": "roughneck_05_m",
+  "job": "roughneck",
+  "g": "m",
+  "age": "30s",
+  "look": "Cap, dark skin, mustache. Skeptical"
+ },
+ {
+  "id": "roughneck_06_f",
+  "job": "roughneck",
+  "g": "f",
+  "age": "20s",
+  "look": "Cap, strong brows, heavy jacket. Not backing down"
+ },
+ {
+  "id": "roughneck_06_m",
+  "job": "roughneck",
+  "g": "m",
+  "age": "60s",
+  "look": "Cap, gray goatee, sunken cheeks. Close to retiring"
+ },
+ {
+  "id": "scientist_01_f",
+  "job": "scientist",
+  "g": "f",
+  "age": "30s",
+  "look": "Dark hair, black glasses, nose ring, lab coat. Clever"
+ },
+ {
+  "id": "scientist_01_m",
+  "job": "scientist",
+  "g": "m",
+  "age": "50s",
+  "look": "Receding hair, black glasses, thin. Polite and cold"
+ },
+ {
+  "id": "scientist_02_f",
+  "job": "scientist",
+  "g": "f",
+  "age": "40s",
+  "look": "Hair pinned back, black glasses, dry half smile"
+ },
+ {
+  "id": "scientist_02_m",
+  "job": "scientist",
+  "g": "m",
+  "age": "40s",
+  "look": "Swept hair, black glasses, stubble. Preoccupied"
+ },
+ {
+  "id": "scientist_03_f",
+  "job": "scientist",
+  "g": "f",
+  "age": "20s",
+  "look": "Dark hair tied back, thin glasses. Earnest"
+ },
+ {
+  "id": "scientist_03_m",
+  "job": "scientist",
+  "g": "m",
+  "age": "30s",
+  "look": "Swept black hair, glasses, chin up. Confident"
+ },
+ {
+  "id": "scientist_04_f",
+  "job": "scientist",
+  "g": "f",
+  "age": "30s",
+  "look": "Dark hair tied back, big glasses, faint smile. Friendly"
+ },
+ {
+  "id": "scientist_04_m",
+  "job": "scientist",
+  "g": "m",
+  "age": "30s",
+  "look": "Dark beard, black glasses. Intense"
+ },
+ {
+  "id": "scientist_05_f",
+  "job": "scientist",
+  "g": "f",
+  "age": "40s",
+  "look": "Shaved head, black glasses, dark skin. Commanding"
+ },
+ {
+  "id": "scientist_05_m",
+  "job": "scientist",
+  "g": "m",
+  "age": "30s",
+  "look": "Short twists, black glasses, dark skin. Troubled"
+ },
+ {
+  "id": "scientist_06_f",
+  "job": "scientist",
+  "g": "f",
+  "age": "30s",
+  "look": "Dark hair pinned back, black glasses. Knows more than she says"
+ },
+ {
+  "id": "scientist_06_m",
+  "job": "scientist",
+  "g": "m",
+  "age": "40s",
+  "look": "Fair hair, black glasses, goatee. Skeptical"
+ },
+ {
+  "id": "wildcatter_01_f",
+  "job": "wildcatter",
+  "g": "f",
+  "age": "20s",
+  "look": "Fair ponytail, light skin, plain shirt. Tired of waiting"
+ },
+ {
+  "id": "wildcatter_01_m",
+  "job": "wildcatter",
+  "g": "m",
+  "age": "60s",
+  "look": "Short gray hair and beard, eyes in shadow. Grim"
+ },
+ {
+  "id": "wildcatter_02_f",
+  "job": "wildcatter",
+  "g": "f",
+  "age": "20s",
+  "look": "Dark hair tied back, a hint of a smile. Up for anything"
+ },
+ {
+  "id": "wildcatter_02_m",
+  "job": "wildcatter",
+  "g": "m",
+  "age": "50s",
+  "look": "Dark hair, gray goatee, half in shadow. Private"
+ },
+ {
+  "id": "wildcatter_03_f",
+  "job": "wildcatter",
+  "g": "f",
+  "age": "20s",
+  "look": "Long dark hair tied back, collar up. Bold"
+ },
+ {
+  "id": "wildcatter_03_m",
+  "job": "wildcatter",
+  "g": "m",
+  "age": "60s",
+  "look": "Gray at the temples, white goatee, looking away. Proud"
+ },
+ {
+  "id": "wildcatter_04_f",
+  "job": "wildcatter",
+  "g": "f",
+  "age": "40s",
+  "look": "Dark hair, brown skin, lined eyes. Blunt"
+ },
+ {
+  "id": "wildcatter_04_m",
+  "job": "wildcatter",
+  "g": "m",
+  "age": "60s",
+  "look": "Swept dark hair, big white beard. A storyteller"
+ },
+ {
+  "id": "wildcatter_05_f",
+  "job": "wildcatter",
+  "g": "f",
+  "age": "20s",
+  "look": "Close-cropped hair, dark skin. Calm and sizing you up"
+ },
+ {
+  "id": "wildcatter_05_m",
+  "job": "wildcatter",
+  "g": "m",
+  "age": "50s",
+  "look": "Short hair, graying beard, dark skin. Weighing it up"
+ },
+ {
+  "id": "wildcatter_06_f",
+  "job": "wildcatter",
+  "g": "f",
+  "age": "20s",
+  "look": "Short dark hair, strong brows, pale eyes. Fearless"
+ },
+ {
+  "id": "wildcatter_06_m",
+  "job": "wildcatter",
+  "g": "m",
+  "age": "60s",
+  "look": "Gray hair, long gray beard. Looks like he lost something"
+ }
+]
