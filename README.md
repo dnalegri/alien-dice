@@ -47,7 +47,7 @@ Five files, one per job. Each draws itself into its own closed-off space, so sev
 
 `name`, `note`, `clock`, `level` (0 fine, 1 damaged, 2 critical), `alert`, `left` (seconds on the countdown), `style` (`folders` or `columns`), `readings:[['Power',98]]` (up to three), `hello:{head,text}`, `boot` (lines), and up to six `pages`.
 
-A page: `k` (key), `n` (short name), `long`, `group`, `head`, and any of `text`, `rows`, `tape:{lines,knocks,after}`, `plan`. `again` is a list of texts for the second, third and later visits. `fails:1` gives no answer the first time, `fails:'always'` never answers (`why` says why). `refuse:true` plays the denial. A line starting with `!` is a warning. **Step away** tells the chat which pages were read.
+A page: `k` (key), `n` (short name), `long`, `group`, `head`, and any of `text`, `rows`, `tape:{lines,knocks,after}`, `plan`. `again` is a list of texts for the second, third and later visits. `fails:1` gives no answer the first time, `fails:'always'` never answers (`why` says why). `files:[{name,job,pic,text}]` (up to nine) makes a page of crew files: a numbered list, and each file opens with an ID photo printed in dots. `pic` is a path in this repo without the ending, such as `portraits/officer_02_f`. Leave it out for "No photo". `refuse:true` plays the denial. A line starting with `!` is a warning. **Step away** tells the chat which pages were read.
 
 ## Tracker
 
