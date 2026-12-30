@@ -47,7 +47,7 @@ Five files, one per job. Each draws itself into its own closed-off space, so sev
 
 `name`, `note`, `clock`, `level` (0 fine, 1 damaged, 2 critical), `alert`, `left` (seconds on the countdown), `style` (`folders` or `columns`), `readings:[['Power',98]]` (up to three), `hello:{head,text}`, `boot` (lines), and up to six `pages`.
 
-A page: `k` (key), `n` (short name), `long`, `group`, `head`, and any of `text`, `rows`, `tape:{lines,knocks,after}`, `plan`. `again` is a list of texts for the second, third and later visits. `fails:1` gives no answer the first time, `fails:'always'` never answers (`why` says why). `files:[{name,job,pic,text}]` (up to nine) makes a page of crew files: a numbered list, and each file opens with an ID photo printed in dots. `pic` is a path in this repo without the ending, such as `portraits/officer_02_f`. Leave it out for "No photo". `refuse:true` plays the denial. A line starting with `!` is a warning. **Step away** tells the chat which pages were read.
+A page: `k` (key), `n` (short name), `long`, `group`, `head`, and any of `text`, `rows`, `tape:{lines,knocks,after}`, `plan`. `again` is a list of texts for the second, third and later visits. `fails:1` gives no answer the first time, `fails:'always'` never answers (`why` says why). `files:[{name,job,pic,text}]` (up to nine) makes a page of crew files: a numbered list, and each file opens with an ID photo printed in dots. `pic` is a path in this repo without the ending, such as `crew/054`, chosen from `crew/crew.json`. `gone:true` shows the negative: use it when the ship lists someone as dead or missing, and never explain it. Never use a face that gives away an android nobody knows about. Leave `pic` out for "No photo". `refuse:true` plays the denial. A line starting with `!` is a warning. **Step away** tells the chat which pages were read.
 
 ## Tracker
 
@@ -57,7 +57,7 @@ A page: `k` (key), `n` (short name), `long`, `group`, `head`, and any of `text`,
 
 `me:{deck,x,y,face}`, `goal:{deck,x,y,text,note}`, `scan:{deck,x,y,room,text}`, `room` (picked at the start), and `decks:[{id,name,rooms,doors,vents,terminals}]`. The canvas is about 1000 by 600.
 
-A room: `n`, `at:[x,y,w,h]` or `shape:[[x,y]]`, `hole`, `cut` (corner size), `s` (2 been there, 1 on the map, 0 not seen), `label:[x,y,anchor]`, `inside` (an SVG path), `note`, `lift`, `fresh` (just added). **Send unseen rooms with no name**, so the page can't spoil them. A door: `[x,y,'h' or 'v','l' locked or 'b' broken,label,[x,y]]`.
+A room: `n`, `at:[x,y,w,h]` or `shape:[[x,y]]`, `hole`, `cut` (corner size), `s` (2 been there, 1 on the map, 0 not seen), `label:[x,y,anchor]`, `inside` (an SVG path), `note`, `lift`, `fresh` (just added), `icon` (a ship sign beside the name: AI, Airlock, Alert, Armory, Automed, Biohazard, Cabin, Camera, Cargo, Command, Comms, Cryo, Danger, Docking bay, Duct access, Elevator, Emergency capsule, Exit, Fuel, Galley, Hull Breach, Intercom, Jumpdrive, Lab, Ladder, Maintenance, Medbay, Reactor core, Sensors, Shower, Stairs, Supplies, Terminal, Toilet, Vac suit, Vault, Ventilation, Weapon system, Workshop). **Send unseen rooms with no name**, so the page can't spoil them. A door: `[x,y,'h' or 'v','l' locked or 'b' broken,label,[x,y]]`.
 
 ## Status and cards
 
@@ -77,5 +77,7 @@ A room: `n`, `at:[x,y,w,h]` or `shape:[[x,y]]`, `hole`, `cut` (corner size), `s`
 ## Credits
 
 - Portraits by **od_bo**: https://od-bo.itch.io/alien-rpg-portrait-pack. See `portraits/CREDITS.md`.
+- Crew file photos by **Víctor J. Merino**, CC BY-NC 4.0, not for commercial use: https://ashen-victor.itch.io/sci-fi-character-portraits-poject. See `crew/CREDITS.md`.
+- Ship signs by **Lazarus** (Varga László), MIT: https://gm-lazarus.itch.io/open-spacecraft-icons. See `icons/LICENSE`.
 - The 3D dice throw, the sound tools and the save and send code started in `dnalegri/dice-roller`.
 - Dice drawn with three.js. Lettering: Jost, Schibsted Grotesk, VT323, Panelcut (ours) and Deckbit (cut from DejaVu Sans Mono Bold, notice in `fonts/fonts.css`).

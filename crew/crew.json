@@ -1,0 +1,602 @@
+[
+ {
+  "id": "001",
+  "who": "any",
+  "age": "20s",
+  "look": "Pale hair over one eye, thin glasses, neck scarf"
+ },
+ {
+  "id": "002",
+  "who": "f",
+  "age": "30s",
+  "look": "Long dark hair, heavy brows, high collar. Not impressed"
+ },
+ {
+  "id": "003",
+  "who": "m",
+  "age": "50s",
+  "look": "Bald, huge grin, turtleneck and harness"
+ },
+ {
+  "id": "004",
+  "who": "m",
+  "age": "60s",
+  "look": "Trucker cap marked T, tinted glasses, lined face"
+ },
+ {
+  "id": "005",
+  "who": "m",
+  "age": "50s",
+  "look": "Quilted flight helmet, rough beard, worried eyes"
+ },
+ {
+  "id": "006",
+  "who": "f",
+  "age": "20s",
+  "look": "Wild light hair, headset, sly smile"
+ },
+ {
+  "id": "007",
+  "who": "m",
+  "age": "50s",
+  "look": "Flat-top, square jaw, scowl"
+ },
+ {
+  "id": "008",
+  "who": "any",
+  "age": "30s",
+  "look": "Shaved head, barcode on the forehead, blank stare. Reads as an android"
+ },
+ {
+  "id": "009",
+  "who": "m",
+  "age": "60s",
+  "look": "Messy white hair, tired smile, suit collar"
+ },
+ {
+  "id": "011",
+  "who": "any",
+  "age": "20s",
+  "look": "Light hair over one eye, officer's jacket"
+ },
+ {
+  "id": "012",
+  "who": "f",
+  "age": "20s",
+  "look": "Short hair, freckles, crooked smile, fur collar"
+ },
+ {
+  "id": "013",
+  "who": "m",
+  "age": "50s",
+  "look": "Swept-back hair, big mustache, goatee, puffy collar"
+ },
+ {
+  "id": "014",
+  "who": "f",
+  "age": "20s",
+  "look": "Bob with clips, bandaged nose, hood and breathing gear"
+ },
+ {
+  "id": "015",
+  "who": "m",
+  "age": "30s",
+  "look": "Black hair, scar over one eye, striped scarf"
+ },
+ {
+  "id": "016",
+  "who": "f",
+  "age": "20s",
+  "look": "Long black hair over one eye, star on her cheek"
+ },
+ {
+  "id": "017",
+  "who": "m",
+  "age": "50s",
+  "look": "Side part, frown, padded jacket"
+ },
+ {
+  "id": "018",
+  "who": "f",
+  "age": "30s",
+  "look": "Flight cap with an antenna, anxious"
+ },
+ {
+  "id": "019",
+  "who": "m",
+  "age": "50s",
+  "look": "Bald, small glasses, medical badge, calm"
+ },
+ {
+  "id": "020",
+  "who": "any",
+  "age": "60s",
+  "look": "Glasses low on the nose, a smile that is too wide, medical badge"
+ },
+ {
+  "id": "021",
+  "who": "m",
+  "age": "20s",
+  "look": "Short curls, circle on the forehead, shoulder camera"
+ },
+ {
+  "id": "022",
+  "who": "m",
+  "age": "30s",
+  "look": "Cap with a star, one-eyed lens, puffy collar"
+ },
+ {
+  "id": "024",
+  "who": "m",
+  "age": "20s",
+  "look": "High pale curls, clear glasses, officer's coat"
+ },
+ {
+  "id": "025",
+  "who": "any",
+  "age": "20s",
+  "look": "Big lensed headgear, bandaged nose, young and unsure"
+ },
+ {
+  "id": "026",
+  "who": "robot",
+  "age": "none",
+  "look": "Smooth mask of a face, small smile, black uniform. A robot"
+ },
+ {
+  "id": "027",
+  "who": "m",
+  "age": "50s",
+  "look": "Trucker cap, long hair, heavy mustache"
+ },
+ {
+  "id": "028",
+  "who": "f",
+  "age": "30s",
+  "look": "Hair pulled back, stars above her brows, headset, hard look"
+ },
+ {
+  "id": "029",
+  "who": "m",
+  "age": "30s",
+  "look": "Curls, headset, bandaged nose, small beard, medical badge"
+ },
+ {
+  "id": "031",
+  "who": "m",
+  "age": "70s",
+  "look": "Wild white sideburns, scar across the face, glare"
+ },
+ {
+  "id": "032",
+  "who": "any",
+  "age": "20s",
+  "look": "Spiky hair, headband, laughing out loud"
+ },
+ {
+  "id": "033",
+  "who": "any",
+  "age": "20s",
+  "look": "Big light curls, overjoyed, emotional support badge"
+ },
+ {
+  "id": "034",
+  "who": "f",
+  "age": "30s",
+  "look": "Shaved head, one raised brow, anchor collar"
+ },
+ {
+  "id": "035",
+  "who": "m",
+  "age": "40s",
+  "look": "Tight pilot helmet, breathing gear, startled"
+ },
+ {
+  "id": "036",
+  "who": "m",
+  "age": "30s",
+  "look": "Cap marked T, freckles, eyes nearly shut, headset"
+ },
+ {
+  "id": "037",
+  "who": "m",
+  "age": "30s",
+  "look": "Swept hair, lines painted down the face, a 7 on the forehead"
+ },
+ {
+  "id": "038",
+  "who": "f",
+  "age": "20s",
+  "look": "Bob, round glasses, goggles pushed up"
+ },
+ {
+  "id": "039",
+  "who": "m",
+  "age": "20s",
+  "look": "Short curls, half smile, inflatable collar, medical badge"
+ },
+ {
+  "id": "040",
+  "who": "m",
+  "age": "40s",
+  "look": "Skull bandana, scarred face, gold-toothed grin"
+ },
+ {
+  "id": "041",
+  "who": "m",
+  "age": "40s",
+  "look": "Black hood with earpieces, sneer"
+ },
+ {
+  "id": "042",
+  "who": "f",
+  "age": "30s",
+  "look": "Black hood with a gem, cool and distant"
+ },
+ {
+  "id": "043",
+  "who": "any",
+  "age": "40s",
+  "look": "Long straight hair, visor over the eyes, frown"
+ },
+ {
+  "id": "044",
+  "who": "f",
+  "age": "30s",
+  "look": "Lensed cap, mole on one cheek, steady look"
+ },
+ {
+  "id": "045",
+  "who": "robot",
+  "age": "none",
+  "look": "Smooth robot face, name tag saying it is here to help. A cheap android"
+ },
+ {
+  "id": "046",
+  "who": "f",
+  "age": "20s",
+  "look": "High ponytail, earrings, suit and tie, far too cheerful. Android badge"
+ },
+ {
+  "id": "048",
+  "who": "f",
+  "age": "40s",
+  "look": "Long fringe over one eye, hard stare, work jacket"
+ },
+ {
+  "id": "049",
+  "who": "m",
+  "age": "50s",
+  "look": "Helmet marked 81, broad face, sideburns"
+ },
+ {
+  "id": "051",
+  "who": "m",
+  "age": "60s",
+  "look": "Glass suit helmet, thick mustache, furious"
+ },
+ {
+  "id": "053",
+  "who": "m",
+  "age": "40s",
+  "look": "Miner's cap, thin mustache, toothy grin"
+ },
+ {
+  "id": "054",
+  "who": "f",
+  "age": "40s",
+  "look": "Long curls, scar on one cheek, implant at the temple"
+ },
+ {
+  "id": "055",
+  "who": "m",
+  "age": "20s",
+  "look": "Big curls, breathing gear, quiet"
+ },
+ {
+  "id": "056",
+  "who": "f",
+  "age": "20s",
+  "look": "Black bob, painted cheeks, medical collar"
+ },
+ {
+  "id": "059",
+  "who": "m",
+  "age": "30s",
+  "look": "Shaved head, barcode on the forehead. Reads as an android"
+ },
+ {
+  "id": "060",
+  "who": "f",
+  "age": "20s",
+  "look": "Two buns, long earrings, delighted, suit collar"
+ },
+ {
+  "id": "061",
+  "who": "m",
+  "age": "40s",
+  "look": "Padded tank helmet, heavy face, eyes shut"
+ },
+ {
+  "id": "062",
+  "who": "f",
+  "age": "30s",
+  "look": "Shaved sides, high curls, clear eye shield, shocked"
+ },
+ {
+  "id": "063",
+  "who": "m",
+  "age": "20s",
+  "look": "Neat hair, smirk, vest, badge saying not a human. An android"
+ },
+ {
+  "id": "064",
+  "who": "any",
+  "age": "teens",
+  "look": "Freckled face in a round suit helmet"
+ },
+ {
+  "id": "065",
+  "who": "m",
+  "age": "50s",
+  "look": "Riveted old diving-style helmet marked 5B, tired"
+ },
+ {
+  "id": "066",
+  "who": "any",
+  "age": "20s",
+  "look": "Half-shaved head, plasters, missing tooth, manic grin"
+ },
+ {
+  "id": "067",
+  "who": "m",
+  "age": "60s",
+  "look": "Headband, round glasses, gentle smile, suit collar"
+ },
+ {
+  "id": "069",
+  "who": "m",
+  "age": "60s",
+  "look": "Tied-up dreads, long mustache, wide eyes"
+ },
+ {
+  "id": "070",
+  "who": "f",
+  "age": "40s",
+  "look": "Big soft curls, medals on her jacket, sure of herself"
+ },
+ {
+  "id": "071",
+  "who": "m",
+  "age": "50s",
+  "look": "Balding, eyepiece, buttoned coat, scowl"
+ },
+ {
+  "id": "072",
+  "who": "f",
+  "age": "20s",
+  "look": "Long black hair, headset, vest, badge saying not a human. An android"
+ },
+ {
+  "id": "073",
+  "who": "f",
+  "age": "30s",
+  "look": "Cap pulled over her eyes, tie, many pockets"
+ },
+ {
+  "id": "074",
+  "who": "any",
+  "age": "20s",
+  "look": "Messy hair, eyepiece, freckles, half smile"
+ },
+ {
+  "id": "075",
+  "who": "m",
+  "age": "20s",
+  "look": "Dark curls, stripes on one cheek, bored"
+ },
+ {
+  "id": "076",
+  "who": "f",
+  "age": "30s",
+  "look": "Round helmet marked 8, sharp eyes, scarf"
+ },
+ {
+  "id": "077",
+  "who": "m",
+  "age": "40s",
+  "look": "Open suit helmet, black mustache, grim"
+ },
+ {
+  "id": "078",
+  "who": "m",
+  "age": "50s",
+  "look": "Peaked cap, sunglasses, a commander's collar"
+ },
+ {
+  "id": "079",
+  "who": "m",
+  "age": "40s",
+  "look": "Bandana, headset, quilted neck guard"
+ },
+ {
+  "id": "080",
+  "who": "any",
+  "age": "20s",
+  "look": "Huge heavy-duty suit marked 3, small worried face"
+ },
+ {
+  "id": "081",
+  "who": "m",
+  "age": "70s",
+  "look": "Tiny topknot, white mustache, exhausted"
+ },
+ {
+  "id": "082",
+  "who": "f",
+  "age": "30s",
+  "look": "Short hair, wide grin, radiation suit"
+ },
+ {
+  "id": "083",
+  "who": "m",
+  "age": "60s",
+  "look": "Bald, big white beard, gear and hoses"
+ },
+ {
+  "id": "084",
+  "who": "m",
+  "age": "50s",
+  "look": "Headband, breathing tube, wide suit collar"
+ },
+ {
+  "id": "085",
+  "who": "m",
+  "age": "50s",
+  "look": "Curly topknot, broken nose, scowl"
+ },
+ {
+  "id": "086",
+  "who": "f",
+  "age": "20s",
+  "look": "Braid, glasses, freckles, about to say something"
+ },
+ {
+  "id": "087",
+  "who": "m",
+  "age": "20s",
+  "look": "Big dark curls, safety glasses, easy smile"
+ },
+ {
+  "id": "088",
+  "who": "any",
+  "age": "20s",
+  "look": "Skull eyepatch, swept hair, fur collar"
+ },
+ {
+  "id": "089",
+  "who": "m",
+  "age": "30s",
+  "look": "Goggles, huge grin, small beard, breathing gear"
+ },
+ {
+  "id": "090",
+  "who": "m",
+  "age": "70s",
+  "look": "Bald, breathing tube, one tear tattoo, tired"
+ },
+ {
+  "id": "091",
+  "who": "m",
+  "age": "20s",
+  "look": "Goggles pushed up, turtleneck, serious"
+ },
+ {
+  "id": "092",
+  "who": "f",
+  "age": "20s",
+  "look": "Black bob, big headset, eyes shut, patches"
+ },
+ {
+  "id": "093",
+  "who": "m",
+  "age": "60s",
+  "look": "Fighter helmet, walrus mustache, alarmed"
+ },
+ {
+  "id": "094",
+  "who": "any",
+  "age": "20s",
+  "look": "Hard hat with a camera, plaster on the nose, freckles"
+ },
+ {
+  "id": "096",
+  "who": "m",
+  "age": "20s",
+  "look": "Tied-up locs, sharp smile, radio on one shoulder"
+ },
+ {
+  "id": "099",
+  "who": "m",
+  "age": "40s",
+  "look": "Curled mustache, tiny mohawk, dress uniform"
+ },
+ {
+  "id": "100",
+  "who": "f",
+  "age": "20s",
+  "look": "Fur-lined flight cap, sideways glance, small smile"
+ },
+ {
+  "id": "101",
+  "who": "any",
+  "age": "none",
+  "look": "Slotted helmet, no face showing"
+ },
+ {
+  "id": "104",
+  "who": "any",
+  "age": "none",
+  "look": "Sealed suit helmet, no face showing"
+ },
+ {
+  "id": "105",
+  "who": "m",
+  "age": "30s",
+  "look": "Tattooed face and neck, curls, hood"
+ },
+ {
+  "id": "106",
+  "who": "any",
+  "age": "none",
+  "look": "Gas mask with round black lenses"
+ },
+ {
+  "id": "109",
+  "who": "any",
+  "age": "none",
+  "look": "An empty suit helmet"
+ },
+ {
+  "id": "112",
+  "who": "any",
+  "age": "none",
+  "look": "Suit helmet with a solid black visor"
+ },
+ {
+  "id": "114",
+  "who": "any",
+  "age": "none",
+  "look": "Heavy security helmet, one small light"
+ },
+ {
+  "id": "115",
+  "who": "any",
+  "age": "none",
+  "look": "Deep-work helmet with many lenses"
+ },
+ {
+  "id": "117",
+  "who": "any",
+  "age": "none",
+  "look": "Pilot helmet with mirrored lenses"
+ },
+ {
+  "id": "118",
+  "who": "any",
+  "age": "none",
+  "look": "Suit helmet with a lit targeting display"
+ },
+ {
+  "id": "cat",
+  "who": "cat",
+  "age": "none",
+  "look": "A cat in a vest that says emotional support pet"
+ },
+ {
+  "id": "dog",
+  "who": "dog",
+  "age": "none",
+  "look": "A happy dark dog with a breathing collar"
+ }
+]
