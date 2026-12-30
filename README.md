@@ -34,7 +34,7 @@ Seven files, one per job. Each draws itself into its own closed-off space, so se
 |---|---|
 | `skill` | `a:['Wits',3]`, `s:['Comtech',2]`, `mods:[['Tool',1]]`, `say:{win,over,fail}` |
 | `vs` | the same, and `them:['Name',dice]` |
-| `attack` | the same as skill, and `hit` (weapon damage) |
+| `attack` | the same as skill, and `hit` (weapon damage). It asks for an ammo roll only with Ranged Combat. `ammo:true` or `ammo:false` overrides that, for a gun used up close or a weapon with one shot |
 | `dodge` | the same as skill, `them`, and `hit` |
 | `panic` | nothing |
 | `supply` | `what`: `Air`, `Ammo` or `Power` |
